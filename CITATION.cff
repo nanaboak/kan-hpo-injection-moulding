@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Tuning Kolmogorov-Arnold networks for injection moulding quality prediction"
+type: software
+license: MIT
+repository-code: "https://github.com/nanaboak/kan-hpo-injection-moulding"
+keywords:
+  - injection moulding
+  - Kolmogorov-Arnold network
+  - hyperparameter optimisation
+  - quality prediction
+authors:
+  - family-names: Boakye
+    given-names: Prince Nana
+    affiliation: Sunway University
+  - family-names: Hafizh
+    given-names: Hadyan
+    affiliation: Sunway University
+  - family-names: Lohar
+    given-names: Pintu
+    affiliation: Sunway University
+  - family-names: Abdul Majeed
+    given-names: Anwar P.P.
+    affiliation: Sunway University
+preferred-citation:
+  type: article
+  title: "Tuning KANs Across Data Scales: A Comparative Study of Hyperparameter Optimisers and Training Variability in Injection Moulding Quality Prediction"
+  journal: "Journal of Intelligent Manufacturing"
+  status: submitted
+  authors:
+    - family-names: Boakye
+      given-names: Prince Nana
+    - family-names: Hafizh
+      given-names: Hadyan
+    - family-names: Lohar
+      given-names: Pintu
+    - family-names: Abdul Majeed
+      given-names: Anwar P.P.
